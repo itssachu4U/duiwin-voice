@@ -1,0 +1,974 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>👑 VIP FREE GIFT CODE | TASHAN WIN</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #0c0524, #1a0933);
+            color: #fff;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 15px;
+            position: relative;
+            overflow: hidden;
+            touch-action: manipulation;
+        }
+        
+        body::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 20% 30%, rgba(106, 27, 154, 0.2) 0%, transparent 40%),
+                radial-gradient(circle at 80% 70%, rgba(33, 150, 243, 0.2) 0%, transparent 40%);
+            z-index: -1;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 400px;
+            height: 95vh;
+            max-height: 800px;
+            background: rgba(15, 10, 35, 0.95);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.7);
+            border: 2px solid rgba(255, 215, 0, 0.4);
+            position: relative;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .header {
+            background: linear-gradient(90deg, #8e24aa, #4a148c);
+            padding: 20px 15px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            border-bottom: 3px solid gold;
+            flex-shrink: 0;
+        }
+        
+        .header::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.3) 0%, rgba(255,255,255,0) 60%);
+            transform: rotate(30deg);
+            animation: shine 3s infinite;
+        }
+        
+        .crown-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 10px;
+            gap: 10px;
+        }
+        
+        .crown {
+            font-size: 28px;
+            color: gold;
+            text-shadow: 0 0 15px rgba(255, 215, 0, 0.9);
+            animation: pulse 2s infinite;
+        }
+        
+        .title {
+            font-size: 22px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+            background: linear-gradient(45deg, #ffd700, #ff9800);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 3px 6px rgba(0,0,0,0.4);
+            line-height: 1.2;
+        }
+        
+        .subtitle {
+            font-size: 16px;
+            font-weight: 500;
+            opacity: 0.9;
+            margin-top: 5px;
+            color: #ffd700;
+        }
+        
+        .content {
+            padding: 15px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            overflow-y: auto;
+            -webkit-overflow-scrolling: touch;
+            scroll-behavior: smooth;
+            overscroll-behavior: contain;
+        }
+        
+        /* Hide scrollbar for Chrome, Safari and Opera */
+        .content::-webkit-scrollbar {
+            display: none;
+        }
+        
+        /* Hide scrollbar for IE, Edge and Firefox */
+        .content {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+        
+        .benefits {
+            margin-bottom: 15px;
+        }
+        
+        .benefit-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 12px;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 12px;
+            border-radius: 10px;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 215, 0, 0.1);
+        }
+        
+        .benefit-item:hover {
+            transform: translateY(-3px);
+            background: rgba(106, 27, 154, 0.25);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+        
+        .benefit-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, #4a00e0, #8e2de2);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-right: 12px;
+            flex-shrink: 0;
+            font-size: 18px;
+            color: gold;
+        }
+        
+        .benefit-text {
+            flex: 1;
+        }
+        
+        .benefit-title {
+            font-weight: 600;
+            font-size: 14px;
+            margin-bottom: 3px;
+            color: #ffd700;
+        }
+        
+        .benefit-desc {
+            font-size: 12px;
+            opacity: 0.85;
+            line-height: 1.4;
+        }
+        
+        .timer-container {
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 12px;
+            padding: 15px;
+            text-align: center;
+            margin: 15px 0;
+            border: 1px solid rgba(255, 215, 0, 0.3);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .timer-label {
+            font-size: 14px;
+            margin-bottom: 10px;
+            color: #ff9800;
+        }
+        
+        .timer {
+            font-size: 32px;
+            font-weight: 700;
+            color: #4cff00;
+            text-shadow: 0 0 15px rgba(76, 255, 0, 0.7);
+            margin: 8px 0;
+            letter-spacing: 1px;
+            font-family: 'Courier New', monospace;
+        }
+        
+        .timer-sub {
+            font-size: 12px;
+            opacity: 0.8;
+            color: #90caf9;
+        }
+        
+        .buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin: 15px 0;
+        }
+        
+        .btn {
+            padding: 16px;
+            border-radius: 12px;
+            border: none;
+            font-weight: 700;
+            font-size: 16px;
+            text-align: center;
+            cursor: pointer;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+        
+        .btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.15);
+            z-index: -1;
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.4s ease;
+        }
+        
+        .btn:hover::before {
+            transform: scaleX(1);
+        }
+        
+        .btn-primary {
+            background: linear-gradient(90deg, #ff5722, #ff9800);
+            box-shadow: 0 5px 20px rgba(255, 152, 0, 0.5);
+            animation: pulse 2s infinite;
+        }
+        
+        .btn-primary:hover, .btn-primary:active {
+            box-shadow: 0 8px 25px rgba(255, 152, 0, 0.7);
+            transform: translateY(-3px) scale(1.02);
+        }
+        
+        .btn-secondary {
+            background: linear-gradient(90deg, #2196f3, #03a9f4);
+            box-shadow: 0 5px 15px rgba(33, 150, 243, 0.5);
+        }
+        
+        .btn-secondary:hover, .btn-secondary:active {
+            box-shadow: 0 8px 25px rgba(33, 150, 243, 0.7);
+            transform: translateY(-3px);
+        }
+        
+        .btn-disabled {
+            background: linear-gradient(90deg, #555, #777);
+            cursor: not-allowed;
+            opacity: 0.7;
+        }
+        
+        .btn-disabled:hover {
+            transform: none;
+            box-shadow: none;
+        }
+        
+        .contact {
+            text-align: center;
+            padding: 12px;
+            font-size: 12px;
+            color: #90caf9;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            margin-top: 10px;
+        }
+        
+        .contact a {
+            color: #4fc3f7;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        
+        .contact a:hover {
+            text-decoration: underline;
+            color: #ffd700;
+        }
+        
+        .steps {
+            display: flex;
+            justify-content: space-between;
+            margin: 15px 0;
+            position: relative;
+        }
+        
+        .steps::before {
+            content: '';
+            position: absolute;
+            top: 16px;
+            left: 10%;
+            width: 80%;
+            height: 2px;
+            background: linear-gradient(to right, #8e24aa, #ff9800);
+            z-index: 0;
+        }
+        
+        .step {
+            text-align: center;
+            flex: 1;
+            padding: 8px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .step-number {
+            width: 30px;
+            height: 30px;
+            background: linear-gradient(135deg, #8e24aa, #4a148c);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0 auto 8px;
+            font-weight: 700;
+            font-size: 16px;
+            color: gold;
+            border: 2px solid rgba(255, 215, 0, 0.7);
+            box-shadow: 0 0 8px rgba(255, 215, 0, 0.3);
+        }
+        
+        .step-text {
+            font-size: 11px;
+            opacity: 0.9;
+            font-weight: 500;
+        }
+        
+        .floating {
+            position: absolute;
+            z-index: -1;
+            animation: float 8s infinite ease-in-out;
+        }
+        
+        .floating:nth-child(1) {
+            top: 10%;
+            left: 5%;
+            font-size: 20px;
+        }
+        
+        .floating:nth-child(2) {
+            top: 20%;
+            right: 5%;
+            font-size: 26px;
+            animation-delay: 1s;
+        }
+        
+        .floating:nth-child(3) {
+            bottom: 20%;
+            left: 7%;
+            font-size: 24px;
+            animation-delay: 2s;
+        }
+        
+        .floating:nth-child(4) {
+            bottom: 30%;
+            right: 10%;
+            font-size: 18px;
+            animation-delay: 3s;
+        }
+        
+        .bonus-box {
+            background: linear-gradient(120deg, #8e24aa, #4a148c);
+            border-radius: 10px;
+            padding: 8px;
+            text-align: center;
+            border: 1px solid rgba(255, 215, 0, 0.4);
+            position: relative;
+            overflow: visible;
+        }
+        
+        .bonus-text {
+            position: relative;
+            z-index: 1;
+            font-weight: 700;
+            font-size: 14px;
+            color: #ffd700;
+            text-shadow: 0 1px 3px rgba(0,0,0,0.5);
+        }
+        
+        .lock-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 12px;
+            z-index: 2;
+        }
+        
+        .lock-overlay i {
+            font-size: 24px;
+            color: gold;
+            animation: pulse 1.5s infinite;
+        }
+        
+        /* Audio overlay */
+        .audio-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.85);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+            text-align: center;
+            padding: 20px;
+        }
+        
+        .audio-overlay h2 {
+            color: #ffd700;
+            font-size: 24px;
+            margin-bottom: 20px;
+            text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+        }
+        
+        .audio-overlay p {
+            margin-bottom: 30px;
+            font-size: 18px;
+            color: #fff;
+            max-width: 300px;
+        }
+        
+        .audio-overlay button {
+            background: linear-gradient(90deg, #ff5722, #ff9800);
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            border-radius: 50px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(255, 152, 0, 0.5);
+            animation: pulse 2s infinite;
+        }
+        
+        .audio-overlay button i {
+            margin-right: 10px;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.03); }
+            100% { transform: scale(1); }
+        }
+        
+        @keyframes shine {
+            0% { transform: rotate(30deg) translateX(-100%); }
+            100% { transform: rotate(30deg) translateX(100%); }
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-15px) rotate(10deg); }
+        }
+        
+        .tooltip {
+            position: relative;
+            display: inline-block;
+            width: 100%;
+        }
+        
+        .tooltip .tooltiptext {
+            visibility: hidden;
+            width: 100%;
+            background-color: rgba(0, 0, 0, 0.85);
+            color: #fff;
+            text-align: center;
+            border-radius: 6px;
+            padding: 8px;
+            position: absolute;
+            z-index: 1;
+            bottom: 125%;
+            left: 0;
+            opacity: 0;
+            transition: opacity 0.3s;
+            font-size: 11px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+        
+        .tooltip:hover .tooltiptext {
+            visibility: visible;
+            opacity: 1;
+        }
+        
+        .testimonial {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+            padding: 12px;
+            margin: 12px 0;
+            border: 1px solid rgba(255, 215, 0, 0.2);
+        }
+        
+        .testimonial-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+        
+        .testimonial-avatar {
+            width: 34px;
+            height: 34px;
+            background: linear-gradient(135deg, #ff9800, #ff5722);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-right: 8px;
+            font-size: 16px;
+        }
+        
+        .testimonial-name {
+            font-weight: 600;
+            font-size: 14px;
+            color: #ffd700;
+        }
+        
+        .testimonial-text {
+            font-size: 12px;
+            opacity: 0.9;
+            font-style: italic;
+        }
+        
+        /* Media queries for smaller devices */
+        @media (max-height: 700px) {
+            .container {
+                height: 98vh;
+                max-height: 700px;
+            }
+            
+            .header {
+                padding: 15px 12px;
+            }
+            
+            .title {
+                font-size: 20px;
+            }
+            
+            .subtitle {
+                font-size: 14px;
+            }
+            
+            .content {
+                padding: 12px;
+            }
+            
+            .benefit-item {
+                padding: 10px;
+                margin-bottom: 10px;
+            }
+            
+            .benefit-icon {
+                width: 36px;
+                height: 36px;
+                font-size: 16px;
+            }
+            
+            .benefit-title {
+                font-size: 13px;
+            }
+            
+            .benefit-desc {
+                font-size: 11px;
+            }
+            
+            .timer {
+                font-size: 28px;
+            }
+            
+            .btn {
+                padding: 14px;
+                font-size: 15px;
+            }
+        }
+        
+        @media (max-height: 600px) {
+            .container {
+                max-height: 600px;
+            }
+            
+            .header {
+                padding: 12px 10px;
+            }
+            
+            .title {
+                font-size: 18px;
+            }
+            
+            .subtitle {
+                font-size: 13px;
+            }
+            
+            .content {
+                padding: 10px;
+            }
+            
+            .bonus-box {
+                padding: 10px;
+                margin: 10px 0;
+            }
+            
+            .bonus-text {
+                font-size: 12px;
+            }
+            
+            .timer-container {
+                padding: 12px;
+                margin: 10px 0;
+            }
+            
+            .timer-label {
+                font-size: 12px;
+            }
+            
+            .timer {
+                font-size: 24px;
+            }
+            
+            .audio-overlay h2 {
+                font-size: 20px;
+            }
+            
+            .audio-overlay p {
+                font-size: 16px;
+            }
+        }
+        
+        /* Scroll fix */
+        .content {
+            min-height: 0;
+            overscroll-behavior: contain;
+            -webkit-overflow-scrolling: touch;
+        }
+        
+        /* Fix for iOS scrolling */
+        @supports (-webkit-overflow-scrolling: touch) {
+            .content {
+                overflow-y: scroll;
+            }
+        }
+    </style>
+
+
+
+
+</head>
+<body>
+    <!-- Floating elements for visual interest -->
+    <div class="floating">💰</div>
+    <div class="floating">🎁</div>
+    <div class="floating">💎</div>
+    <div class="floating">👑</div>
+    
+    <!-- Audio overlay for user interaction -->
+    <div class="audio-overlay" id="audioOverlay">
+        <h2>Welcome to VIP Club!</h2>
+        <p>Tap the button below to enable audio and experience our VIP registration page</p>
+        <button id="enableAudioBtn">
+            <i class="fas fa-volume-up"></i> ENABLE AUDIO
+        </button>
+    </div>
+
+    
+    
+    <div class="container">
+        <div class="header">
+            <div class="crown-container">
+                <div class="crown">👑</div>
+                <div class="crown">👑</div>
+            </div>
+            <h1 class="title">TASHAN WIN VIP FREE GIFT CODE</h1>
+            <p class="subtitle">Exclusive Access to Daily ₹5,000 Gift Codes</p>
+        </div>
+        
+        <div class="content">
+            <div class="benefits">
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="benefit-text">
+                        <div class="benefit-title">98% Accurate Prediction</div>
+                        <div class="benefit-desc">Industry-leading prediction technology for maximum wins</div>
+                    </div>
+                </div>
+                
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <div class="benefit-text">
+                        <div class="benefit-title">Daily ₹5,000 Gift Codes</div>
+                        <div class="benefit-desc">Claim your daily gift codes for free gameplay</div>
+                    </div>
+                </div>
+                
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <div class="benefit-text">
+                        <div class="benefit-title">VIP Daily ₹5,000 Target</div>
+                        <div class="benefit-desc">Premium VIP members achieve daily targets consistently</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bonus-box">
+                <div class="bonus-text">🎉 REGISTER NOW & GET ₹100 INSTANT BONUS!</div>
+            </div>
+            
+            <div class="timer-container">
+                <div class="timer-label">FREE REGISTRATION ENDS IN</div>
+                <div class="timer" id="time">01:00</div>
+                <div class="timer-sub">Hurry! Only 17 spots remaining</div>
+            </div>
+            
+            <div class="buttons">
+                <!-- TOP REGISTRATION BUTTON -->
+                <button id="registerButton1" class="btn btn-primary">
+                    <i class="fas fa-user-plus"></i> DOWNLOAD HACK
+                </button>
+                
+                <div class="tooltip">
+                    <div style="position: relative;">
+                        <button id="joinButton" class="btn btn-disabled">
+                            <i class="fab fa-telegram"></i> JOIN VIP GROUP
+                        </button>
+                        <div class="lock-overlay">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                    </div>
+                    <span class="tooltiptext">Bhai Phale Regiser Kro fir VIP Group JOIN karna😒</span>
+                </div>
+            </div>
+            
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-text">Register</div>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-text">Join Group</div>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-text">Claim Gift</div>
+                </div>
+            </div>
+            
+            <!-- BOTTOM REGISTRATION BUTTON -->
+            <button id="registerButton2" class="btn btn-primary">
+                <i class="fas fa-user-plus"></i> FREE SERVER DOWNLOAD
+            </button>
+            
+            <div class="contact">
+                For any problem contact: <a href="https://t.me/+WyeVzoCUmqUwYWY1" target="_blank">@HORNETLIVE</a>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Audio element -->
+    <audio id="bgAudio" loop>
+        <source src="VOICEHACK.mp3" type="audio/mpeg">
+    </audio>
+    
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const registerButton1 = document.getElementById("registerButton1");
+            const registerButton2 = document.getElementById("registerButton2");
+            const joinButton = document.getElementById("joinButton");
+            const timerElement = document.getElementById("time");
+            const lockOverlay = document.querySelector('.lock-overlay');
+            const audio = document.getElementById('bgAudio');
+            const audioOverlay = document.getElementById('audioOverlay');
+            const enableAudioBtn = document.getElementById('enableAudioBtn');
+            
+            // Initialize timer
+            let seconds = 60;
+            let spots = 17;
+            let registered = false;
+            
+            // Function to start audio
+            function startAudio() {
+                audio.play()
+                    .then(() => {
+                        console.log("Audio started successfully");
+                        audioOverlay.style.display = 'none';
+                    })
+                    .catch(error => {
+                        console.log("Audio play error:", error);
+                        // If still blocked, show instructions
+                        audioOverlay.querySelector('p').innerHTML = "Audio could not start automatically. Please enable audio permissions in your browser settings.";
+                    });
+            }
+            
+            // Enable audio on user interaction
+            enableAudioBtn.addEventListener('click', function() {
+                startAudio();
+            });
+            
+            // Try to autoplay on page load
+            audio.play()
+                .then(() => {
+                    // Success! Hide the overlay
+                    audioOverlay.style.display = 'none';
+                })
+                .catch(error => {
+                    console.log("Autoplay blocked, showing overlay");
+                    // If autoplay fails, keep the overlay visible
+                    audioOverlay.style.display = 'flex';
+                });
+            
+            function updateTimer() {
+                const minutes = Math.floor(seconds / 60);
+                const remainingSeconds = seconds % 60;
+                timerElement.textContent = `${minutes.toString().padStart(2, '0')}:${remainingSeconds.toString().padStart(2, '0')}`;
+                
+                if (seconds <= 0) {
+                    clearInterval(timerInterval);
+                    timerElement.textContent = "00:00";
+                    timerElement.style.color = "#ff5252";
+                    document.querySelector('.timer-sub').textContent = "Offer expired!";
+                } else {
+                    seconds--;
+                    
+                    // Randomly decrease spots occasionally
+                    if (Math.random() > 0.8 && spots > 0) {
+                        spots--;
+                        document.querySelector('.timer-sub').textContent = `Hurry! Only ${spots} spots remaining`;
+                    }
+                }
+            }
+            
+            const timerInterval = setInterval(updateTimer, 1000);
+            updateTimer();
+            
+            // Function to handle registration
+            function handleRegistration() {
+                // Open the registration page
+                window.open(
+                    "https://d1yei2z3i6k35z.cloudfront.net/11607429/689129356f6e0_ASSANDUIWINUPDATED.apk",
+                    "_blank"
+                );
+                
+                // Enable the join button after registration
+                joinButton.classList.remove("btn-disabled");
+                joinButton.classList.add("btn-secondary");
+                joinButton.disabled = false;
+                
+                // Remove lock overlay
+                lockOverlay.style.display = 'none';
+                
+                // Set registered flag
+                registered = true;
+                
+                // Show success message
+                alert("Registration successful! Ab JOIN KRO VIP Group🤩.");
+            }
+            
+            // Event listeners for both registration buttons
+            registerButton1.addEventListener("click", function() {
+                registerButton1.innerHTML = '<i class="fas fa-spinner fa-spin"></i> PROCESSING...';
+                setTimeout(handleRegistration, 1500);
+            });
+            
+            registerButton2.addEventListener("click", function() {
+                registerButton2.innerHTML = '<i class="fas fa-spinner fa-spin"></i> PROCESSING...';
+                setTimeout(handleRegistration, 1500);
+            });
+            
+            // Event listener for the Telegram button
+            joinButton.addEventListener("click", function() {
+                if (!registered) {
+                    // Show error message if not registered
+                    alert("Please complete registration first to unlock VIP group access!");
+                    return;
+                }
+                
+                if (!joinButton.disabled) {
+                    // Animate button
+                    joinButton.style.transform = "scale(0.95)";
+                    setTimeout(() => {
+                        joinButton.style.transform = "";
+                    }, 200);
+                    
+                    window.open("https://t.me/+WyeVzoCUmqUwYWY1", "_blank");
+                }
+            });
+            
+            // Add animation to benefit items one by one
+            const benefitItems = document.querySelectorAll('.benefit-item');
+            benefitItems.forEach((item, index) => {
+                setTimeout(() => {
+                    item.style.animation = "fadeIn 0.5s ease-out";
+                }, 300 * index);
+            });
+            
+            // Fix scrolling on iOS devices
+            let lastTouchY = 0;
+            const contentEl = document.querySelector('.content');
+            
+            contentEl.addEventListener('touchstart', function(e) {
+                lastTouchY = e.touches[0].clientY;
+            });
+            
+            contentEl.addEventListener('touchmove', function(e) {
+                const deltaY = e.touches[0].clientY - lastTouchY;
+                const atTop = this.scrollTop <= 0;
+                const atBottom = this.scrollTop + this.clientHeight >= this.scrollHeight;
+                
+                if ((deltaY > 0 && atTop) || (deltaY < 0 && atBottom)) {
+                    e.preventDefault();
+                }
+                
+                lastTouchY = e.touches[0].clientY;
+            }, { passive: false });
+        });
+    </script>
+</body>
+</html>
